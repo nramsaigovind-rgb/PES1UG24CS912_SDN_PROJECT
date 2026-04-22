@@ -1,0 +1,3 @@
+timestamp,scenario,path_mode,blocked,packets,min_rtt_ms,max_rtt_ms,avg_rtt_ms,packet_loss_percent
+2026-04-22 16:14:33,normal_forwarding,primary,False,5,41.7,122.0,58.12,0.0
+2026-04-22 16:14:39,alternate_path,alternate,False,5,101.0,103.0,101.8,0.0
